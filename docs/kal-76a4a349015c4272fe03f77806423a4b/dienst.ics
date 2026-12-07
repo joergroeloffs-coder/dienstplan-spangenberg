@@ -498,12 +498,12 @@ DESCRIPTION:KW 49/2026\, Stand: 2026-11-30 12:04\, Datei: 49KW2026 5. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53@wdr-besatzungsliste
-DTSTAMP:20261120T054800Z
-LAST-MODIFIED:20261120T054800Z
-SEQUENCE:2
+DTSTAMP:20261207T054800Z
+LAST-MODIFIED:20261207T054800Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261231
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
-DESCRIPTION:KW 53/2026\, Stand: 2026-11-20 05:48\, Datei: 53KW2026 2. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nGSM Jähnig Martin\nNWB Hansen\, Frithjof\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNW Pfeifer\, Sebastian\nNWB Matthiesen\, Stephan\nNWB* Benmerad\, Reda
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-07 05:48\, Datei: 53KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nGSM Jähnig Martin\nNWB Hansen\, Frithjof\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNW Pfeifer\, Sebastian\nNWB Matthiesen\, Stephan\nNWB* Benmerad\, Reda
 END:VEVENT
 END:VCALENDAR
