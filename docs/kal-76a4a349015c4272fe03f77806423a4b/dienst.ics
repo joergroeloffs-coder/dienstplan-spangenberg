@@ -506,4 +506,14 @@ DTEND;VALUE=DATE:20261231
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
 DESCRIPTION:KW 53/2026\, Stand: 2026-12-07 05:48\, Datei: 53KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nGSM Jähnig Martin\nNWB Hansen\, Frithjof\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNW Pfeifer\, Sebastian\nNWB Matthiesen\, Stephan\nNWB* Benmerad\, Reda
 END:VEVENT
+BEGIN:VEVENT
+UID:dienstplan-2027-W01@wdr-besatzungsliste
+DTSTAMP:20261210T175200Z
+LAST-MODIFIED:20261210T175200Z
+SEQUENCE:4
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270109
+SUMMARY:Besatzungsliste: Spalte unklar (bitte PDF pruefen)
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-10 17:52\, Datei: 01KW2027 3. Änderung.pdf
+END:VEVENT
 END:VCALENDAR
