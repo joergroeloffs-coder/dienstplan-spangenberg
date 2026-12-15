@@ -314,16 +314,19 @@
     "vorgaenger_text": null
   },
   "2027-W02": {
-    "category": null,
-    "date_from": null,
-    "date_to": null,
+    "besatzung_text": "NK Englmaier, Jan\nNEO Schumacher, Sascha\nTLM Erichsen, Torge\nTWB Jacobsen, Bernd\nGSM Petersen, Dennis\nNWB Porath, Ingo\nNW* Spangenberg, Jan Tim",
+    "category": "SCHLESWIG - HOLSTEIN",
+    "date_from": "2027-01-08",
+    "date_to": "2027-01-15",
     "farbe_schiff": null,
-    "file": null,
-    "mtime": null,
-    "nachbar_links": null,
-    "rang": null,
-    "sequence": 0,
-    "summary": null
+    "file": "02KW2027.pdf",
+    "mtime": "2026-12-15 06:04",
+    "nachbar_links": "Freie Tage",
+    "rang": "NW*",
+    "revision": 0,
+    "sequence": 1,
+    "summary": "Dienst auf SCHLESWIG - HOLSTEIN",
+    "vorgaenger_text": "NK Hellmann, Johann-Eck\nNEO Roeloffs, Jörg\nTLM Kohn, Marco\nGSM Bersuch, Sören\nNWB Matthiesen, Stephan\nNW Pfeifer, Sebastian\nNWB* Benmerad, Reda"
   },
   "2027-W03": {
     "category": null,
