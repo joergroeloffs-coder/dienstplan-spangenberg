@@ -418,32 +418,32 @@ DESCRIPTION:KW 49/2026\, Stand: 2026-11-30 12:04\, Datei: 49KW2026 5. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W53@wdr-besatzungsliste
-DTSTAMP:20261207T054800Z
-LAST-MODIFIED:20261207T054800Z
-SEQUENCE:3
+DTSTAMP:20261221T182000Z
+LAST-MODIFIED:20261221T182000Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261231
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
-DESCRIPTION:KW 53/2026\, Stand: 2026-12-07 05:48\, Datei: 53KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nGSM Jähnig Martin\nNWB Hansen\, Frithjof\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNW Pfeifer\, Sebastian\nNWB Matthiesen\, Stephan\nNWB* Benmerad\, Reda
+DESCRIPTION:KW 53/2026\, Stand: 2026-12-21 18:20\, Datei: 53KW2026 4. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Helms\, Leander\nTLM Erichsen\, Torge\nGSM Jähnig Martin\nNWB Hansen\, Frithjof\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNW Pfeifer\, Sebastian\nNWB Matthiesen\, Stephan\nNWB* Benmerad\, Reda
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W01@wdr-besatzungsliste
-DTSTAMP:20261210T175200Z
-LAST-MODIFIED:20261210T175200Z
-SEQUENCE:4
+DTSTAMP:20261221T182700Z
+LAST-MODIFIED:20261221T182700Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20270109
 SUMMARY:Besatzungsliste: Spalte unklar (bitte PDF pruefen)
-DESCRIPTION:KW 1/2027\, Stand: 2026-12-10 17:52\, Datei: 01KW2027 3. Änderung.pdf
+DESCRIPTION:KW 1/2027\, Stand: 2026-12-21 18:27\, Datei: 01KW2027 4. Änderung.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2027-W02@wdr-besatzungsliste
-DTSTAMP:20261215T060400Z
-LAST-MODIFIED:20261215T060400Z
-SEQUENCE:1
+DTSTAMP:20261221T182900Z
+LAST-MODIFIED:20261221T182900Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270116
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
-DESCRIPTION:KW 2/2027\, Stand: 2026-12-15 06:04\, Datei: 02KW2027.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda
+DESCRIPTION:KW 2/2027\, Stand: 2026-12-21 18:29\, Datei: 02KW2027 1. Änderung.pdf\n\nBesatzung:\nNK Englmaier\, Jan\nNEO Schumacher\, Sascha\nTLM Erichsen\, Torge\nTWB Jacobsen\, Bernd\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNW* Spangenberg\, Jan Tim\n\nVorwoche (steigt aus):\nNK Hellmann\, Johann-Eck\nNEO Roeloffs\, Jörg\nTLM Kohn\, Marco\nGSM Bersuch\, Sören\nNWB Matthiesen\, Stephan\nNW Pfeifer\, Sebastian\nNWB* Benmerad\, Reda
 END:VEVENT
 END:VCALENDAR
