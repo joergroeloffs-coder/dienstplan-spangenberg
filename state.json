@@ -269,6 +269,14 @@
     "vorgaenger_text": null
   },
   "2026-W53": {
+    "abfahrten_pro_tag": {
+      "25.12.2026": "HW 2:18 / NW 9:10 / HW 14:53 / NW 21:29\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n12:55 Wyk-Wittdün\n14:05 Wittdün-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk",
+      "26.12.2026": "HW 3:08 / NW 10:05 / HW 15:46 / NW 22:20\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:15 Wyk-Dagebüll\n17:30 Dagebüll-Wyk\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk",
+      "27.12.2026": "HW 4:01 / NW 10:59 / HW 16:38 / NW 23:09\n6:00 Wyk-Dagebüll\n7:15 Dagebüll-Wyk\n8:15 Wyk-Wittdün\n9:30 Wittdün-Wyk\n10:45 Wyk-Dagebüll\n12:00 Dagebüll-Wyk\n13:20 Wyk-Dagebüll\n15:05 Dagebüll-Wyk\n16:15 Wyk-Dagebüll\n17:30 Dagebüll-Wyk\n18:40 Wyk-Dagebüll\n19:45 Dagebüll-Wyk\n20:40 Wyk-Wittdün",
+      "28.12.2026": "HW 4:52 / NW 11:48 / HW 17:27 / NW 23:53\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün",
+      "29.12.2026": "HW 5:39 / HW 18:12 / NW 12:32\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n15:15 Wyk-Dagebüll\n16:30 Dagebüll-Wyk\n17:40 Wyk-Dagebüll\n18:45 Dagebüll-Wyk\n19:40 Wyk-Wittdün",
+      "30.12.2026": "HW 6:24 / NW 0:36 / HW 18:59 / NW 13:17\n6:00 Wittdün-Wyk\n7:15 Wyk-Dagebüll\n8:25 Dagebüll-Wyk\n9:35 Wyk-Dagebüll\n11:00 Dagebüll-Wyk\n12:10 Wyk-Dagebüll\n14:05 Dagebüll-Wyk\n16:30 Wyk-Dagebüll (vorl.)\n17:30 Dagebüll-Wyk"
+    },
     "besatzung_text": "NK Englmaier, Jan\nNEO Helms, Leander\nTLM Erichsen, Torge\nGSM Jähnig Martin\nNWB Hansen, Frithjof\nNWB Porath, Ingo\nNW* Spangenberg, Jan Tim",
     "category": "SCHLESWIG - HOLSTEIN",
     "date_from": "2026-12-23",
